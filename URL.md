@@ -1,0 +1,13 @@
+https://www.robotcombatevents.com/
+https://www.robotcombatevents.com/events/{id}
+https://www.robotcombatevents.com/events/{id}/competitions/{id}
+https://www.robotcombatevents.com/event_map
+https://www.robotcombatevents.com/searches/new
+https://www.robotcombatevents.com/announcements
+https://www.robotcombatevents.com/users/edit
+https://www.robotcombatevents.com/dashboard
+https://www.robotcombatevents.com/groups
+https://www.robotcombatevents.com/groups/{id}
+https://www.robotcombatevents.com/groups/{id}/resources/{id}
+https://www.robotcombatevents.com/types?year={year}
+https://www.robotcombatevents.com/types/{type}?year={year}
